@@ -10,4 +10,4 @@ First-year **B.Tech Robotics & AI** student at Manipal University Jaipur. I focu
 `C` · `Python` · `Arduino` · `Qiskit` 
 
 #### Connect
-[LinkedIn]((https://www.linkedin.com/in/agastya-kapoor-161885424/)) · [Email](agastyakap21@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/agastya-kapoor-161885424/) · [Email](agastyakap21@gmail.com)
