@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Agastya 👋
 
-<!--
-**AlexAce49/AlexAce49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year **B.Tech Robotics & AI** student at Manipal University Jaipur. I focus on building foundational systems in code, simulation, and hardware.
 
-Here are some ideas to get you started:
+- **Currently building:** A line-follower robot (Arduino) and introductory quantum entanglement simulations in Qiskit.
+- **Learning:** C, Python, MATLAB and Adobe Express
+- **Interests:** Autonomous systems, embedded electronics, and algorithmic simulation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tools & Stack
+`C` · `Python` · `Arduino` · `Qiskit` 
+
+#### Connect
+[LinkedIn]((https://www.linkedin.com/in/agastya-kapoor-161885424/)) · [Email](agastyakap21@gmail.com)
